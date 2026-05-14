@@ -30,7 +30,7 @@ Users should be able to:
 
 ### Links
 
-- Live Site URL: (https://your-live-site-url.com)
+- Live Site URL: (https://nomanalibaloch.github.io/Social-Links-Profile/)
 
 ## My process
 
@@ -79,5 +79,5 @@ this is just a start I am gonna build alot more projects and alot more tougher a
 
 ## Author
 
-- Website - (https://www.your-site.com)
+- Website - (https://nomanalibaloch.github.io/Social-Links-Profile/)
 - Frontend Mentor - (https://www.frontendmentor.io/profile/nomanalibaloch)
